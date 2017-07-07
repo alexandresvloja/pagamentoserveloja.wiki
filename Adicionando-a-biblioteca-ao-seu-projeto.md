@@ -13,6 +13,6 @@ Em App.gradle, deve está assim:
 ```gradle
 dependencies {
     ...
-    compile 'com.github.alexandresvloja:pagamentoserveloja:1.0.5'
+    compile 'com.github.alexandresvloja:pagamentoserveloja:1.0.8'
 }
 ```
