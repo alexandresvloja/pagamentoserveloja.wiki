@@ -58,7 +58,7 @@ transacaoServeloja.setNumParcelas(TransacaoEnum.QntParcelas.DOZE_PARCELAS_SEM_JU
 Esses status, são utilizados no Callback _RespostaTransacaoClienteListener_, onde é chamado o método _onRespostaTransacaoCliente(int status, Object o, String s)_.
 
 ```java
- @Override
+@Override
 public void onRespostaTransacaoCliente(int status, Object o, String s) {
     Log.d(TAG, "onRespostaTransacaoCliente: Status " + status);
     Log.d(TAG, "onRespostaTransacaoCliente: Obsercação " + s);
