@@ -133,3 +133,4 @@ public void onRespostaTransacaoCliente(int status, Object o, String s) {
 * Transação inválida
 * Transação rejeitada pelo autorizador
 * Cartão de chip inserido pela tarja
+* Passar esse cartão usando o CHIP não é suportado, por favor repita a operação usando Tarja Magnética
