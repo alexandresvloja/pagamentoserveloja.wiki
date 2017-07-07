@@ -15,6 +15,14 @@ public void setStatusBluetoothListener(StatusBluetoothListener statusBluetoothLi
 public void iniciarServicoBluetooth(boolean checkPermissoes)
 ```
 
+* Permissões necessárias
+
+```xml
+<uses-permission android:name="android.permission.BLUETOOTH" />
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+```    
+
 * Para o serviço do Bluetooth
 ```java
 public void pararServicoBluetooth()
@@ -68,5 +76,5 @@ public void iniciarComunicacaoPinpad(final BluetoothDevice dispositivo, final Re
 
 * Verifica se existe comunicação entre o aparelho e a Pinpad
 ```java
-servelojaBluetooth.checkPinpadConectado()
+public boolean servelojaBluetooth.checkPinpadConectado()
 ```
