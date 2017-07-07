@@ -33,6 +33,7 @@ public class TransacaoEnum {
         public static final int REGISTRO_TRANSACAO_SERVELOJA_SUCESSO = 6;
         public static final int REGISTRO_TRANSACAO_SEGURA_SERVELOJA_FALHA = 7;
         public static final int REGISTRO_TRANSACAO_SEGURA_SERVELOJA_SUCESSO = 8;
+        public static final int MENSAGEM_ERRO_OBSERVACAO = 9;
     }
     
 }
@@ -96,3 +97,27 @@ public void onRespostaTransacaoCliente(int status, Object o, String s) {
     }
 }
 ```
+
+## Outros Status
+### Existem mais alguns possíveis Status, logo, para obter os outros Status, é necessário utilizar a Flag _MENSAGEM_ERRO_OBSERVACAO_ e ler a Observação do Callback, por exemplo: 
+
+```java
+@Override
+public void onRespostaTransacaoCliente(int status, Object o, String s) {
+    Log.d(TAG, "onRespostaTransacaoCliente: Status " + status);
+    Log.d(TAG, "onRespostaTransacaoCliente: Obsercação " + s);
+    switch (status) {        
+        case TransacaoEnum.StatusSeveloja.MENSAGEM_ERRO_OBSERVACAO:
+            Log.d(TAG, "onRespostaTransacaoCliente: MENSAGEM_ERRO_OBSERVACAO");
+            Log.d(TAG, "onRespostaTransacaoCliente: Obervação" + s);
+            break;
+        default:
+            break;
+    }
+}
+```
+
+## Possíveis observações
+* Tabelas desatualizadas
+* Tabelas desatualizadas
+* Tabelas desatualizadas
