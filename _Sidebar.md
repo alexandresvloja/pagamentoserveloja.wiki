@@ -3,7 +3,7 @@
   * [Métodos](https://github.com/alexandresvloja/pagamentoserveloja/wiki/ServeloaBlueetooth-::-M%C3%A9todos)
   * [Implementaçõ simples](https://github.com/alexandresvloja/pagamentoserveloja/wiki/ServeloaBlueetooth-::-Implementa%C3%A7%C3%A3o-Simples)
   * [Pareando com a Pinpad](https://github.com/alexandresvloja/pagamentoserveloja/wiki/ServeloaBlueetooth-::-Pareando-com-a-Pinpad)
-* [Implementação completa](https://github.com/alexandresvloja/pagamentoserveloja/wiki/ServeloaBlueetooth-::-Implementa%C3%A7%C3%A3o-Completa)
+  * [Implementação completa](https://github.com/alexandresvloja/pagamentoserveloja/wiki/ServeloaBlueetooth-::-Implementa%C3%A7%C3%A3o-Completa)
 
 
 
