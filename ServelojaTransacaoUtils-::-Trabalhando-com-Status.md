@@ -99,7 +99,7 @@ public void onRespostaTransacaoCliente(int status, Object o, String s) {
 ```
 
 ## Outros Status
-### Existem mais alguns possíveis Status, logo, para obter os outros Status, é necessário utilizar a Flag _MENSAGEM_ERRO_OBSERVACAO_ e ler a Observação do Callback, por exemplo: 
+Existem mais alguns possíveis Status, logo, para obter os outros Status, é necessário utilizar a Flag _MENSAGEM_ERRO_OBSERVACAO_ e ler a Observação do Callback, por exemplo: 
 
 ```java
 @Override
@@ -119,5 +119,17 @@ public void onRespostaTransacaoCliente(int status, Object o, String s) {
 
 ## Possíveis observações
 * Tabelas desatualizadas
-* Tabelas desatualizadas
-* Tabelas desatualizadas
+* Operação cancelada pelo usuário
+* Transação não aprovada
+* Sem conexão com a Internet
+* Erro genérico
+* Sem conexão com a Pinpad
+* Valor inválido para passar a transação
+* Cartão removido pelo usuário indevidamente
+* Tempo expirado, tente novamente
+* Erro na leitura das informações do cartão, tente novamente
+* Dispositivo bluetooth não possui a biblioteca compartilhada
+* Não houve resposta do Pinpad
+* Transação inválida
+* Transação rejeitada pelo autorizador
+* Cartão de chip inserido pela tarja
